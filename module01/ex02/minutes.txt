@@ -1,22 +1,24 @@
 MINUTES — Marketing launch of the AUBE range
-- Date: [today's date], meeting at 14:02
-- Participants: [You] (project manager, ran the meeting), Marek (sales director), Sofia (designer), Léo (marketing)
+- Date: 10 December 7419
+- Participants: Me (Project manager, chair), Marek (Manager), Sofia (Designer), Léo (Marketing)
 
 DECISIONS
-- Retail price of the bedside lamp: 79 euros (not 89), to stay in line with Bazar Betelgeuse's positioning as entry level. Margins checked, still profitable.
-- Photo shoot: in 14 days (not 11), because the photographer is not available earlier. Léo needs the photos within 3 weeks, so this still works.
-- Ad budget: 12,000 euros (not 15,000), subject to approval by the finance department. Main channels: ads on the Sub-Etha network and inserts in the Hitchhiker's Guide to the Galaxy.
+- The retail price of the bedside lamp is 79 euros.
+- The photo shoot will take place on 24 December 7419. The photos are needed by 31 December 7419 at the latest.
+- The advertising budget to submit to Finance is 12,000 euros.
+- Influencers will be decided later, once the budget is approved.
 
 ACTIONS
 | What | Who | By when |
 |------|-----|---------|
-| Confirm the photo shoot date with the photographer | [You] | As soon as possible |
-| Write and send the photo shoot brief | Sofia | Within 1 week |
-| Redo the budget breakdown at 12,000 euros and send it to Marek | Léo | In 4 days |
-| Get the 12,000 euro budget approved by finance | Marek | In 8 days |
-| Send the influencer list with a cost estimate | Léo | In 8 days |
-| Send the minutes (price corrected to 79 euros) | [You] | Tonight |
+| Produce the matt brass prototypes | Thomas | 19 December 7419 |
+| Confirm the new shoot date with the photographer | Me | Not specified |
+| Send the photo shoot brief | Sofia | 17 December 7419 |
+| Redo the ad budget breakdown and send it to Marek | Léo | 14 December 7419 |
+| Get the 12,000 euro budget approved by Finance (meeting) | Marek | 18 December 7419 |
+| Send the influencer list with a cost estimate | Léo | 18 December 7419 |
+| Write and send the minutes | Me | 10 December 7419 |
 
 OPEN ISSUES
-- Influencers: not decided. Open question: do we pay them or just send them lamps? To be decided once the budget is approved, after Léo's list and cost estimate.
-- Finance approval of the 12,000 euro budget is still pending.
+- Should influencers be paid, or only be sent lamps?
+- Finance has not yet approved the 12,000 euro budget.
