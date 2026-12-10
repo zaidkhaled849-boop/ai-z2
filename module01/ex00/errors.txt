@@ -1,14 +1,14 @@
 MISTAKE 1
 - What the AI says: The Young Traveller Grant is available to all private-sector employees under 35.
-- What the portal says (section §2): The grant is for "young people under 30 in an apprenticeship or vocational training". The AI got both the age (30, not 35) and the eligible group (apprentices/vocational trainees, not all employees) wrong.
-- How I found out: I compared the AI's claim with the "Who for?" line of §2 on the portal and checked it against my situation.
+- What the portal says (section §2): It is for "Young people under 30 in an apprenticeship or vocational training".
+- How I found out: I compared the AI's age limit and eligibility with section §2 of the official portal.
 
 MISTAKE 2
-- What the AI says: The Large Family Bonus is paid to families from two dependent children, and I can claim it with my two children.
-- What the portal says (section §3): It is for "families with at least 3 dependent children, the youngest born less than 2 years ago (or expected)". My family has 2 children, and the youngest is 6, so I fail both conditions. The AI also never mentioned the age condition.
-- How I found out: I compared the number of children and the age condition in §3 with the AI's answer and with the family described in the subject.
+- What the AI says: With two dependent children, you can claim the Large Family Bonus.
+- What the portal says (section §3): It is for "Families with at least 3 dependent children, the youngest born less than 2 years ago (or expected)".
+- How I found out: I compared my household (2 children, aged 9 and 6) with the conditions in section §3.
 
 MISTAKE 3
-- What the AI says: Families moving for work are entitled to a "Family Mobility" tax credit of 25% of moving costs, capped at €2,000 (box 7MF).
-- What the portal says (section §7 and the closing line): This benefit does not exist on the portal. The page says "No other moving benefit is currently offered by the organisations of the Galactic Union", and that the portal is the only official source.
-- How I found out: I searched the portal for "Family Mobility", checked all 7 sections, and found nothing. Then I read the closing sentence.
+- What the AI says: There is a "Family Mobility" tax credit of 25% of moving costs, capped at €2,000, declared in box 7MF.
+- What the portal says (section §5, and the end of the page): §5 only offers a deduction of actual expenses, not a tax credit. The page ends with "No other moving benefit is currently offered by the organisations of the Galactic Union."
+- How I found out: I looked through §1 to §7 and searched the portal for "tax credit" and "7MF". This benefit does not appear.
