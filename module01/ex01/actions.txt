@@ -1,25 +1,14 @@
 | Action | Owner | Deadline |
 |--------|-------|----------|
 | Answer Sofia's questions about the packaging | You | Today |
-
 | Reply to Helena with a firm answer on quantities and arrange a call | You | Reply today, call in the next few days |
-
 | Ask Helena when packaging files are needed and whether she must approve them | You | Today |
-
 | Send Marek the AUBE status update | You | Before the committee, in 2 days at 9am |
-
 | Send the matt brass renders to Helena | Sofia | In 3 days |
-
 | Confirm the exact number of globes to Aiko (1,500 or 1,800) | Thomas | In 4 days |
-
 | Book the transport for the globes | Aiko | Number needed in 4 days to keep the slot |
-
 | If Helena accepts, order the 300 extra globes from Santraginus Glass | Thomas | To be confirmed |
-
 | Produce the 3 matt brass prototypes | Thomas | In 9 days |
-
 | Prepare the packaging with the new Bazar Betelgeuse logo | Sofia | To be confirmed (logo changes in 10 days) |
-
 | Deliver the 1,500 globes to Light City | Kofi | In 21 days |
-
 | Assemble the lamps and ship them to the client's warehouses | Thomas | Before the launch, in 42 days |
